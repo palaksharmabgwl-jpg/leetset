@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/palaksharmabgwl-jpg/leetset/tree/master/0001-two-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/palaksharmabgwl-jpg/leetset/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/palaksharmabgwl-jpg/leetset/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
@@ -18,4 +19,8 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/palaksharmabgwl-jpg/leetset/tree/master/1480-running-sum-of-1d-array) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/palaksharmabgwl-jpg/leetset/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
